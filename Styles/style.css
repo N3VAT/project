@@ -234,6 +234,16 @@ h1,h2{
     font-weight: bold;
 }
 
+/* Эффект при наведении */
+.sale-card {
+    transition: transform 0.3s;
+}
+
+.sale-card:hover {
+    transform: translateY(-8px);
+    cursor: pointer;
+}
+
 @font-face {
   font-family: "SourceSansPro";
   src: url(../Fonts/SourceSansPro-Bold.ttf);
