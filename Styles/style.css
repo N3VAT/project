@@ -212,6 +212,28 @@ h1,h2{
   width: 170px;
   height: 55px;
 }
+
+.sale-card img {
+    width: 100%;
+    border-radius: 16px;
+}
+
+.sale-card h3 {
+    font-size: 22px;
+    color: #424242;
+    margin: 15px 0 10px;
+}
+
+.sale-card p {
+    display: inline-block;
+    background-color: #fdeadf;
+    color: #f17228;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
 @font-face {
   font-family: "SourceSansPro";
   src: url(../Fonts/SourceSansPro-Bold.ttf);
