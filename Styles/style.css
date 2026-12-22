@@ -302,6 +302,47 @@ h1,h2{
     line-height: 1.5;
 }
 
+/* Популярные блюда */
+.popular-items {
+    padding: 60px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.popular-items h2 {
+    text-align: center;
+    font-size: 40px;
+    color: #212121;
+    margin-bottom: 45px;
+}
+
+.food-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.food-card {
+    width: 220px;
+}
+
+.food-card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.food-card h3 {
+    margin: 15px 0 10px;
+    color: #424242;
+    font-size: 19px;
+}
+
+.food-card p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
 @font-face {
   font-family: "SourceSansPro";
   src: url(../Fonts/SourceSansPro-Bold.ttf);
