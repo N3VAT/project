@@ -258,6 +258,43 @@ h1,h2{
     cursor: pointer;
 }
 
+/* Этапы оформления заказа */
+.how-it-works {
+    padding: 70px 20px;
+    background: linear-gradient(#fff4d8, #ffffff);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.how-it-works h2 {
+    color: #f17228;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.step {
+    width: 240px;
+}
+
+.step img {
+    width: 100px;
+    height: 110px;
+    object-fit: contain;
+}
+
+.step h3 {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #434343;
+}
+
 @font-face {
   font-family: "SourceSansPro";
   src: url(../Fonts/SourceSansPro-Bold.ttf);
