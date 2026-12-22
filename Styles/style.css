@@ -214,6 +214,19 @@ h1,h2{
   height: 55px;
 }
 
+.sales-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 80px 20px;
+}
+
+.sale-card {
+    width: 280px;
+    font-family: Arial, sans-serif;
+}
+
 .sale-card img {
     width: 100%;
     border-radius: 16px;
