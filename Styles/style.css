@@ -343,6 +343,24 @@ h1,h2{
     margin-bottom: 15px;
 }
 
+/* Кнопки заказа */
+.food-card button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f17228;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.food-card button:hover {
+    background-color: #d95812;
+}
+
 @font-face {
   font-family: "SourceSansPro";
   src: url(../Fonts/SourceSansPro-Bold.ttf);
